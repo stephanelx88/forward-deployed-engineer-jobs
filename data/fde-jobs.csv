@@ -1,5 +1,7 @@
 id,company,title,location,country,seniority,pay_low_usd,pay_high_usd,first_seen,fdetimes_url
 aitomatic-linkedin-4470969615,Aitomatic,Forward-Deployed Engineer,"Ho Chi Minh City, Vietnam",VN,mid,,,2026-10-07,https://fdetimes.net/en/jobs/aitomatic-linkedin-4470969615/
+anthropic-5497409008,Anthropic,Forward Deployed  Engineer,"Tokyo, Japan",JP,mid,,,2026-12-04,https://fdetimes.net/en/jobs/anthropic-5497409008/
+salesforce-jr369574,Salesforce,Deployment Strategist,Singapore - Singapore,SG,mid,,,2026-12-04,https://fdetimes.net/en/jobs/salesforce-jr369574/
 bytedance-7299010957509298459,ByteDance,FDE架构师（云安全） - 安全与风控,"Beijing, China",CN,mid,,,2026-12-03,https://fdetimes.net/en/jobs/bytedance-7299010957509298459/
 bytedance-7699039882883811589,ByteDance,FDE专家-广告业务（北京/上海）,"Beijing, China",CN,mid,,,2026-12-03,https://fdetimes.net/en/jobs/bytedance-7699039882883811589/
 databricks-8922947002,Databricks,"Deployment Strategist, FDE","Tokyo, Japan",JP,mid,,,2026-11-30,https://fdetimes.net/en/jobs/databricks-8922947002/
@@ -448,7 +450,6 @@ amazon-10608223,Amazon (AWS),"Security Engineer, Forward Deployed Engineering, A
 zeit-ai-66203527-9373-4664-93d0-fa3078d7ca92,Zeit AI,Forward-Deployed Engineer,Munich,DE,mid,,,2026-11-19,https://fdetimes.net/en/jobs/zeit-ai-66203527-9373-4664-93d0-fa3078d7ca92/
 salesforce-jr346752,Salesforce,Forward Deployed Engineer,Netherlands - Amsterdam,NL,mid,,,2026-11-19,https://fdetimes.net/en/jobs/salesforce-jr346752/
 salesforce-jr368808,Salesforce,Forward Deployed Engineer,Belgium - Brussels,,mid,,,2026-11-19,https://fdetimes.net/en/jobs/salesforce-jr368808/
-salesforce-jr368805,Salesforce,Forward Deployed Engineer - Denmark,Denmark - Copenhagen,,mid,,,2026-11-19,https://fdetimes.net/en/jobs/salesforce-jr368805/
 salesforce-jr368806,Salesforce,Forward Deployed Engineer - Finland,Finland - Espoo,,mid,,,2026-11-19,https://fdetimes.net/en/jobs/salesforce-jr368806/
 databricks-8948868002,Databricks,"Senior Manager, AI Forward Deployed Engineering","Stockholm, Sweden",SE,senior,,,2026-11-19,https://fdetimes.net/en/jobs/databricks-8948868002/
 databricks-8948870002,Databricks,"Senior Manager, AI Forward Deployed Engineering","Munich, Germany",DE,senior,,,2026-11-19,https://fdetimes.net/en/jobs/databricks-8948870002/
@@ -488,7 +489,7 @@ atalanta-f7625af9-5408-44bd-a707-7f4519ca41d8,Atalanta,Forward Deployed Engineer
 sola-cf2b27be-7dc8-4e14-aff0-512639bac918,Sola,Forward Deployed Engineer,New York City,US,mid,,,2026-11-15,https://fdetimes.net/en/jobs/sola-cf2b27be-7dc8-4e14-aff0-512639bac918/
 simple-ai-652b88c5-199e-41d1-86f6-c367d737a84e,Simple AI,Forward Deployed Engineer,San Francisco,US,mid,,,2026-11-15,https://fdetimes.net/en/jobs/simple-ai-652b88c5-199e-41d1-86f6-c367d737a84e/
 dataleap-8432e3d2-120b-4f16-8119-ca5f0b26661a,Dataleap,Deployment Strategist (Munich Office),Munich,DE,mid,,,2026-11-15,https://fdetimes.net/en/jobs/dataleap-8432e3d2-120b-4f16-8119-ca5f0b26661a/
-dataleap-f19ba5b6-0bb8-4eab-a1f1-614310873140,Dataleap,Founding Deployment Strategist,Munich,DE,mid,,,2026-11-15,https://fdetimes.net/en/jobs/dataleap-f19ba5b6-0bb8-4eab-a1f1-614310873140/
+dataleap-f19ba5b6-0bb8-4eab-a1f1-614310873140,Dataleap,Lead Deployment Strategist (Munich Office),Munich,DE,senior,,,2026-11-15,https://fdetimes.net/en/jobs/dataleap-f19ba5b6-0bb8-4eab-a1f1-614310873140/
 raindrop-2ae60d74-621b-4bbd-b92b-2f64a2979cc9,Raindrop,Forward Deployed Engineer (FDE),San Francisco,US,mid,,,2026-11-15,https://fdetimes.net/en/jobs/raindrop-2ae60d74-621b-4bbd-b92b-2f64a2979cc9/
 rivet-272a7af1-40bb-41de-9249-573f90ff338b,Rivet,"Deployment Strategist, Integration Partnerships","Washington, DC",US,mid,,,2026-11-15,https://fdetimes.net/en/jobs/rivet-272a7af1-40bb-41de-9249-573f90ff338b/
 rivet-f9b0e709-9d66-426b-92ab-19b2635ee617,Rivet,"Deployment Strategist, New Business","Washington, DC",US,mid,,,2026-11-15,https://fdetimes.net/en/jobs/rivet-f9b0e709-9d66-426b-92ab-19b2635ee617/
@@ -607,7 +608,6 @@ amazon-10583531,Amazon (AWS),"Sr Forward Deployed Engineer, Forward Deployment E
 amazon-10583530,Amazon (AWS),"Sr Forward Deployed Engineer, Forward Deployment Engineering","New York, New York, USA",US,senior,,,2026-11-09,https://fdetimes.net/en/jobs/amazon-10583530/
 amazon-10583528,Amazon (AWS),"Sr Forward Deployed Engineer, Forward Deployment Engineering","East Palo Alto, California, USA",US,senior,,,2026-11-09,https://fdetimes.net/en/jobs/amazon-10583528/
 amazon-10583527,Amazon (AWS),"Sr Forward Deployed Engineer, Forward Deployment Engineering","New York, New York, USA",US,senior,,,2026-11-09,https://fdetimes.net/en/jobs/amazon-10583527/
-amazon-10449376,Amazon (AWS),"Sr. Software Development Engineer, AWS Forward Deployed Engineering","New York, New York, USA",US,senior,,,2026-11-09,https://fdetimes.net/en/jobs/amazon-10449376/
 campfire-3192ec42-ef69-4820-ac21-8cc3166c93d1,Campfire,Accounting Deployment Strategist,San Francisco,US,mid,,,2026-11-09,https://fdetimes.net/en/jobs/campfire-3192ec42-ef69-4820-ac21-8cc3166c93d1/
 campfire-f634928c-c977-4cd9-95ae-ec0ab75fdcba,Campfire,Forward Deployed Engineer,San Francisco,US,mid,,,2026-11-09,https://fdetimes.net/en/jobs/campfire-f634928c-c977-4cd9-95ae-ec0ab75fdcba/
 celonis-8198943003,Celonis,Forward Deployed Engineer - CPG/Retail,"Munich, Germany",DE,mid,,,2026-11-09,https://fdetimes.net/en/jobs/celonis-8198943003/

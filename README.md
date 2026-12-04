@@ -32,7 +32,7 @@ The same file is served at https://fdetimes.net/data/fde-jobs.csv.
 | Company | Open roles |
 |---|---|
 | Databricks | 104 |
-| Amazon (AWS) | 88 |
+| Amazon (AWS) | 87 |
 | Palantir | 86 |
 | OpenAI | 45 |
 | Salesforce | 28 |
