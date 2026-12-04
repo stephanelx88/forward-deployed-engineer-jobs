@@ -3,7 +3,7 @@
 Every open Forward Deployed Engineer (FDE) role that [FDE Times](https://fdetimes.net/en/jobs/) tracks, collected mostly from the public
 Greenhouse, Ashby and Lever career boards of the companies that hire FDEs. Updated daily.
 
-**As of 2026-12-03: 955 open roles at 201 companies.** Median posted base pay (midpoint of the range) across 258 US posts: **$201k**.
+**As of 2026-12-04: 945 open roles at 200 companies.** Median posted base pay (midpoint of the range) across 244 US posts: **$200k**.
 
 - Live tracker: [FDE Hiring Tracker](https://fdetimes.net/en/fde-hiring/)
 - Pay analysis: [FDE salary: what job posts actually pay](https://fdetimes.net/en/fde-salary/)
@@ -31,16 +31,16 @@ The same file is served at https://fdetimes.net/data/fde-jobs.csv.
 
 | Company | Open roles |
 |---|---|
-| Databricks | 113 |
+| Databricks | 104 |
 | Amazon (AWS) | 88 |
-| Palantir | 87 |
+| Palantir | 86 |
 | OpenAI | 45 |
-| Salesforce | 29 |
-| Provectus | 24 |
-| ByteDance | 20 |
+| Salesforce | 28 |
+| ByteDance | 22 |
+| Provectus | 20 |
 | Rogo | 19 |
 | Cognition | 13 |
-| Notion | 11 |
+| Snowflake | 12 |
 
 ## Licence and citation
 
