@@ -3,7 +3,7 @@
 Every open Forward Deployed Engineer (FDE) role that [FDE Times](https://fdetimes.net/en/jobs/) tracks, collected mostly from the public
 Greenhouse, Ashby and Lever career boards of the companies that hire FDEs. Updated daily.
 
-**As of 2026-12-05: 926 open roles at 201 companies.** Median posted base pay (midpoint of the range) across 226 US posts: **$205k**.
+**As of 2026-12-05: 927 open roles at 202 companies.** Median posted base pay (midpoint of the range) across 226 US posts: **$205k**.
 
 - Live tracker: [FDE Hiring Tracker](https://fdetimes.net/en/fde-hiring/)
 - Pay analysis: [FDE salary: what job posts actually pay](https://fdetimes.net/en/fde-salary/)
