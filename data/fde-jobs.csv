@@ -1,9 +1,10 @@
 id,company,title,location,country,seniority,pay_low_usd,pay_high_usd,first_seen,fdetimes_url
 aitomatic-linkedin-4470969615,Aitomatic,Forward-Deployed Engineer,"Ho Chi Minh City, Vietnam",VN,mid,,,2026-10-07,https://fdetimes.net/en/jobs/aitomatic-linkedin-4470969615/
+turing-6301629004,Turing,Forward Deployed Engineer,"Gurugram, Haryana, India",IN,mid,,,2026-12-19,https://fdetimes.net/en/jobs/turing-6301629004/
+turing-6301666004,Turing,Forward Deployed Engineer,"Mumbai, Maharashtra, India",IN,mid,,,2026-12-19,https://fdetimes.net/en/jobs/turing-6301666004/
 adobe-r174234,Adobe,Lead Forward Deployed Engineer,Bangalore,,senior,,,2026-12-17,https://fdetimes.net/en/jobs/adobe-r174234/
 snowflake-3413667b-29e0-40d5-846e-d35f8503222d,Snowflake,"Senior Forward Deployed Engineer, Frontier Engineering - Applied AI",AU-Sydney,AU,senior,,,2026-12-17,https://fdetimes.net/en/jobs/snowflake-3413667b-29e0-40d5-846e-d35f8503222d/
 snowflake-314b4b3a-6a24-4b78-a9bb-2f8d8ced45fb,Snowflake,"Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",AU-Sydney,AU,senior,,,2026-12-17,https://fdetimes.net/en/jobs/snowflake-314b4b3a-6a24-4b78-a9bb-2f8d8ced45fb/
-salesforce-jr372560,Salesforce,Forward Deployed Engineer,Australia - Sydney,AU,mid,,,2026-12-17,https://fdetimes.net/en/jobs/salesforce-jr372560/
 tencent-2079883570960318464,Tencent,腾讯云-智慧零售-行业解决方案架构师（AI数智化方向-FDE Consultant）-鞋服/运动/美妆/珠宝等赛道客户-深/上,"Shanghai, China",CN,mid,,,2026-12-16,https://fdetimes.net/en/jobs/tencent-2079883570960318464/
 temus-5512287008,Temus,Forward Deployed Engineer,Singapore,SG,mid,,,2026-12-16,https://fdetimes.net/en/jobs/temus-5512287008/
 temus-5512300008,Temus,"Lead, Forward Deployed Engineering",Singapore,SG,senior,,,2026-12-16,https://fdetimes.net/en/jobs/temus-5512300008/
@@ -11,14 +12,13 @@ bytedance-7719446966909962501,ByteDance,豆包AI大模型FDE（Forward Deployed 
 microsoft-1970393557132393,Microsoft,Senior Software Engineer - Windows Solutions FDE,"Australia, New South Wales, Sydney",AU,senior,,,2026-12-15,https://fdetimes.net/en/jobs/microsoft-1970393557132393/
 microsoft-1970393557111378,Microsoft,"Data Scientist, Forward Deployed Engineering","Australia, New South Wales, Sydney",AU,mid,,,2026-12-15,https://fdetimes.net/en/jobs/microsoft-1970393557111378/
 tencent-2127961785809158144,Tencent,AI软件解决方案专家(FDE)（深圳/北京/上海）,"Shenzhen, China",CN,mid,,,2026-12-15,https://fdetimes.net/en/jobs/tencent-2127961785809158144/
-databricks-8741936002,Databricks,"Senior Manager, FDE (Forward Deployed Engineering)",Remote - India,IN,senior,,,2026-12-14,https://fdetimes.net/en/jobs/databricks-8741936002/
+databricks-8741936002,Databricks,"Manager/Sr Manager, FDE",Remote - India,IN,senior,,,2026-12-14,https://fdetimes.net/en/jobs/databricks-8741936002/
 snowflake-ed2af114-3dd7-4f9d-8c26-24dd4b26a754,Snowflake,Lead Forward Deployed Engineer,IN-Bangalore-MSO,,senior,,,2026-12-14,https://fdetimes.net/en/jobs/snowflake-ed2af114-3dd7-4f9d-8c26-24dd4b26a754/
 hpe-1216216,Hewlett Packard Enterprise,Senior Systems/Software Engineer (FDE/SRE),"Bengaluru, Karnātaka, India",IN,senior,,,2026-12-14,https://fdetimes.net/en/jobs/hpe-1216216/
 cisco-2032732,Cisco,Forward Deployed Software Engineer,"Chiyoda-Ku, Japan",JP,mid,,,2026-12-14,https://fdetimes.net/en/jobs/cisco-2032732/
 databricks-8878948002,Databricks,"AI Engineer, AI FDE","Bengaluru, India",IN,mid,,,2026-12-11,https://fdetimes.net/en/jobs/databricks-8878948002/
 databricks-8878949002,Databricks,"Evergreen - AI Engineer, AI FDE","Mumbai, India",IN,mid,,,2026-12-11,https://fdetimes.net/en/jobs/databricks-8878949002/
 anthropic-5497409008,Anthropic,Forward Deployed  Engineer,"Tokyo, Japan",JP,mid,,,2026-12-04,https://fdetimes.net/en/jobs/anthropic-5497409008/
-salesforce-jr369574,Salesforce,Deployment Strategist,Singapore - Singapore,SG,mid,,,2026-12-04,https://fdetimes.net/en/jobs/salesforce-jr369574/
 bytedance-7299010957509298459,ByteDance,FDE架构师（云安全） - 安全与风控,"Beijing, China",CN,mid,,,2026-12-03,https://fdetimes.net/en/jobs/bytedance-7299010957509298459/
 bytedance-7699039882883811589,ByteDance,FDE专家-广告业务（北京/上海）,"Beijing, China",CN,mid,,,2026-12-03,https://fdetimes.net/en/jobs/bytedance-7699039882883811589/
 databricks-8922947002,Databricks,"Deployment Strategist, FDE","Tokyo, Japan",JP,mid,,,2026-11-30,https://fdetimes.net/en/jobs/databricks-8922947002/
@@ -98,8 +98,7 @@ handshake-c57961b2-fdfa-4537-84b0-6416c42de9e4,Handshake,Senior Forward Deployed
 rogo-7ded2e40-19d5-4450-be64-8f619e980d19,Rogo,"Forward Deployed Banker, Australia","Sydney, Australia",AU,mid,,,2026-10-21,https://fdetimes.net/en/jobs/rogo-7ded2e40-19d5-4450-be64-8f619e980d19/
 rogo-e649fb92-5803-431a-ac34-78e83f7a3a3e,Rogo,"Forward Deployed Banker, Japan",Tokyo,JP,mid,,,2026-10-21,https://fdetimes.net/en/jobs/rogo-e649fb92-5803-431a-ac34-78e83f7a3a3e/
 rogo-468eded5-f9cd-4486-9299-9afc0f0db34f,Rogo,"Forward Deployed Banker, Singapore",Singapore,SG,mid,,,2026-10-21,https://fdetimes.net/en/jobs/rogo-468eded5-f9cd-4486-9299-9afc0f0db34f/
-turing-6192725004,Turing,Forward-Deployed AI Engineer,"Bengaluru, Karnataka, India",IN,mid,,,2026-10-21,https://fdetimes.net/en/jobs/turing-6192725004/
-turing-6192729004,Turing,Forward-Deployed AI Engineer,"Hyderabad, Telangana, India",IN,mid,,,2026-10-21,https://fdetimes.net/en/jobs/turing-6192729004/
+turing-6192725004,Turing,Forward Deployed Engineer,"Bengaluru, Karnataka, India",IN,mid,,,2026-10-21,https://fdetimes.net/en/jobs/turing-6192725004/
 databricks-8876613002,Databricks,Forward Deployed Engineer (FDE),Remote - India,IN,mid,,,2026-10-19,https://fdetimes.net/en/jobs/databricks-8876613002/
 databricks-8876680002,Databricks,Senior Forward Deployed Engineer (Sr FDE),Remote - India,IN,senior,,,2026-10-19,https://fdetimes.net/en/jobs/databricks-8876680002/
 cohere-031c2335-db85-4265-8a88-a54b911be36a,Cohere,"Forward Deployed Engineer, Agentic Platform (Korea)",Korea,KR,mid,,,2026-10-13,https://fdetimes.net/en/jobs/cohere-031c2335-db85-4265-8a88-a54b911be36a/
@@ -140,12 +139,14 @@ palantir-909875b4-1940-41bd-b08d-a269c7235100,Palantir,Forward Deployed Software
 palantir-12e94938-55cb-4ad9-9c05-405ebc9ef430,Palantir,Forward Deployed Software Engineer - Japan Government,"Tokyo, Japan",JP,mid,,,2026-10-07,https://fdetimes.net/en/jobs/palantir-12e94938-55cb-4ad9-9c05-405ebc9ef430/
 palantir-2ad0ab10-34c3-410d-883b-8052864a95cd,Palantir,"Forward Deployed Software Engineer, Internship - Commercial","Seoul, South Korea",KR,early,,,2026-10-07,https://fdetimes.net/en/jobs/palantir-2ad0ab10-34c3-410d-883b-8052864a95cd/
 palantir-341d5cae-a473-4813-9a6c-0f67fcc1b253,Palantir,"Forward Deployed Software Engineer, New Grad - Commercial","Seoul, South Korea",KR,early,,,2026-10-07,https://fdetimes.net/en/jobs/palantir-341d5cae-a473-4813-9a6c-0f67fcc1b253/
+enode-83f20587-d383-46fa-be89-53cda7a83dbd,Enode,Forward Deployed Engineer,Remote - Europe,,mid,,,2026-12-19,https://fdetimes.net/en/jobs/enode-83f20587-d383-46fa-be89-53cda7a83dbd/
+owkin-03293fcf-a811-42b1-8312-5710163939de,Owkin,Senior Forward Deployed Engineer,Paris ,FR,senior,,,2026-12-19,https://fdetimes.net/en/jobs/owkin-03293fcf-a811-42b1-8312-5710163939de/
 cohere-dce2cef0-07cf-494a-b2ae-4270f6de6512,Cohere,"Engineering Manager, FDE Agentic Platform",Canada,CA,senior,,,2026-12-18,https://fdetimes.net/en/jobs/cohere-dce2cef0-07cf-494a-b2ae-4270f6de6512/
 tailscale-4763147005,Tailscale,"Senior Forward-Deployed Engineer, Digital & AI Sovereignty",Remote (Canada); Remote (United Kingdom); Remote (United States),GB,senior,,,2026-12-17,https://fdetimes.net/en/jobs/tailscale-4763147005/
 cresta-5512468008,Cresta,"Strategic Team Lead, Forward-Deployed Product Management",United States (Remote),US,senior,270000,300000,2026-12-16,https://fdetimes.net/en/jobs/cresta-5512468008/
 openai-a5d7531f-2440-49c4-90dd-6dd4039910de,OpenAI,"Manager, Forward Deployed Engineering - UAE","Abu Dhabi, UAE",AE,senior,,,2026-12-16,https://fdetimes.net/en/jobs/openai-a5d7531f-2440-49c4-90dd-6dd4039910de/
 databricks-8984921002,Databricks,Forward Deployed Engineer,"Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington",US,mid,139000,208000,2026-12-16,https://fdetimes.net/en/jobs/databricks-8984921002/
-openai-795dbbc9-998d-4c9e-885a-5598553a186c,OpenAI,"Data Scientist, Forward Deployed Engineering",San Francisco,US,mid,,,2026-12-15,https://fdetimes.net/en/jobs/openai-795dbbc9-998d-4c9e-885a-5598553a186c/
+openai-795dbbc9-998d-4c9e-885a-5598553a186c,OpenAI,"Founding Data Scientist Lead, Forward Deployed Engineering",San Francisco,US,senior,,,2026-12-15,https://fdetimes.net/en/jobs/openai-795dbbc9-998d-4c9e-885a-5598553a186c/
 hcompany-93edfd57-8341-4b0b-a618-7fcadfba407a,H Company,Founding Forward Deployed Engineer - US - NY,Hybrid New York,US,mid,,,2026-12-15,https://fdetimes.net/en/jobs/hcompany-93edfd57-8341-4b0b-a618-7fcadfba407a/
 openai-d2389bb3-5c37-46cb-b171-855193b7f149,OpenAI,"Forward Deployed Engineer (FDE), Physical Engineering - NYC",New York City,US,mid,,,2026-12-14,https://fdetimes.net/en/jobs/openai-d2389bb3-5c37-46cb-b171-855193b7f149/
 openai-e0064896-6918-4b6c-8e85-13f13fecbde8,OpenAI,"Forward Deployed Engineer (FDE), Physical Engineering - SF",New York City,US,mid,,,2026-12-14,https://fdetimes.net/en/jobs/openai-e0064896-6918-4b6c-8e85-13f13fecbde8/
@@ -229,9 +230,6 @@ taktile-5a16ec1c-d81d-44b2-8c24-19e832e49c38,Taktile,Senior Forward Deployed Eng
 taktile-d56d9c0d-5585-43d1-bc94-304bcc4ba11f,Taktile,Senior Forward Deployed Engineer,Berlin Office ,DE,senior,,,2026-11-10,https://fdetimes.net/en/jobs/taktile-d56d9c0d-5585-43d1-bc94-304bcc4ba11f/
 camunda-987fb6e0-1e22-45e5-b152-57acbcb59cb2,Camunda,AI Process Forward Deployed Engineer,Remote,,mid,,,2026-11-09,https://fdetimes.net/en/jobs/camunda-987fb6e0-1e22-45e5-b152-57acbcb59cb2/
 camunda-61f4461d-0d1f-4fc0-8842-11c4325595fa,Camunda,Senior Forward Deployed Engineer,Remote,,senior,,,2026-11-09,https://fdetimes.net/en/jobs/camunda-61f4461d-0d1f-4fc0-8842-11c4325595fa/
-hcompany-4566a86e-8fdd-4b63-b08f-25c670211d25,H Company,Deployment Strategist - US,Hybrid SF/Bay Area,US,mid,,,2026-11-09,https://fdetimes.net/en/jobs/hcompany-4566a86e-8fdd-4b63-b08f-25c670211d25/
-hcompany-0be828aa-2a86-4fb2-9bf8-79f82b60ec9a,H Company,Deployment Strategist - US,Hybrid Austin,US,mid,,,2026-11-09,https://fdetimes.net/en/jobs/hcompany-0be828aa-2a86-4fb2-9bf8-79f82b60ec9a/
-hcompany-91f33f3e-9c5d-43de-80cd-d99adcd49e2c,H Company,Deployment Strategist - US,Hybrid New York,US,mid,,,2026-11-09,https://fdetimes.net/en/jobs/hcompany-91f33f3e-9c5d-43de-80cd-d99adcd49e2c/
 hcompany-53ef301a-ba59-4352-b5f0-bb7f3b6dc9df,H Company,Forward Deployed Engineer,Hybrid Paris,FR,mid,,,2026-11-09,https://fdetimes.net/en/jobs/hcompany-53ef301a-ba59-4352-b5f0-bb7f3b6dc9df/
 hcompany-d9f3664c-b83d-4d13-af2b-3e048157e42f,H Company,Founding Forward Deployed Engineer - US,Hybrid Austin,US,mid,,,2026-11-09,https://fdetimes.net/en/jobs/hcompany-d9f3664c-b83d-4d13-af2b-3e048157e42f/
 hcompany-9d3a4bc3-da2d-4cc7-850b-c4010aa2e02b,H Company,Founding Forward Deployed Engineer - US,Hybrid SF/Bay Area,US,mid,,,2026-11-09,https://fdetimes.net/en/jobs/hcompany-9d3a4bc3-da2d-4cc7-850b-c4010aa2e02b/
@@ -302,7 +300,6 @@ notion-3e988191-692b-48b7-969f-61c000c1636e,Notion,Forward Deployed Architect,"N
 notion-10437426-14c8-4c45-8075-67959ce80393,Notion,"Forward Deployed Engineer, GTM, AMER","San Francisco, California",US,mid,175000,240000,2026-10-09,https://fdetimes.net/en/jobs/notion-10437426-14c8-4c45-8075-67959ce80393/
 snorkelai-5811245004,Snorkel AI,Forward Deployed Researcher - Data as a Service,"New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",US,mid,160000,400000,2026-10-09,https://fdetimes.net/en/jobs/snorkelai-5811245004/
 snowflake-12455179-f3ff-4739-b8c0-c21f3c116b87,Snowflake,"Senior Forward Deployed Engineer, Frontier Engineering - Applied AI",US-CA-Menlo Park,US,senior,,,2026-10-09,https://fdetimes.net/en/jobs/snowflake-12455179-f3ff-4739-b8c0-c21f3c116b87/
-stripe-7747640,Stripe,"Forward Deployed AI Accelerator, Marketing","Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",CA,mid,,,2026-10-09,https://fdetimes.net/en/jobs/stripe-7747640/
 tennr-a439c5b8-1686-4b90-b2bc-cffd761e002d,Tennr,Enterprise Forward Deployed Engineer (Post-Sales),New York City Office,US,mid,,,2026-10-09,https://fdetimes.net/en/jobs/tennr-a439c5b8-1686-4b90-b2bc-cffd761e002d/
 vannevarlabs-4172631007,Vannevar Labs,Forward Deployed Engineer (TS/SCI Clearance Required),Remote,,mid,,,2026-10-09,https://fdetimes.net/en/jobs/vannevarlabs-4172631007/
 baseten-84c1801c-1a65-49fb-aaaa-beeafd530e7e,Baseten,Forward Deployed Engineer,San Francisco,US,mid,,,2026-10-07,https://fdetimes.net/en/jobs/baseten-84c1801c-1a65-49fb-aaaa-beeafd530e7e/
@@ -333,13 +330,19 @@ openai-7b90b83c-ec28-4e65-a235-6675e37b91c3,OpenAI,Forward Deployed Software Eng
 openai-db5a708d-1d7a-4aa3-8dd3-0d0423b6b69f,OpenAI,"Forward Deployed Software Engineer, Gov","Washington, DC",US,mid,,,2026-10-07,https://fdetimes.net/en/jobs/openai-db5a708d-1d7a-4aa3-8dd3-0d0423b6b69f/
 openai-5bbc43df-558a-4e4b-a0cf-83f185c664d7,OpenAI,"Manager, Forward Deployed Engineering - NYC",New York City,US,senior,,,2026-10-07,https://fdetimes.net/en/jobs/openai-5bbc43df-558a-4e4b-a0cf-83f185c664d7/
 ramp-b614563f-3ce6-4dca-b5ba-0e5a6c8bda27,Ramp,"Software Engineer, Forward Deployed, AI Solutions","New York, NY (HQ)",US,mid,,,2026-10-07,https://fdetimes.net/en/jobs/ramp-b614563f-3ce6-4dca-b5ba-0e5a6c8bda27/
+databricks-8980148002,Databricks,Sr. Forward Deployed Engineer,"Toronto, Canada",CA,senior,,,2026-12-19,https://fdetimes.net/en/jobs/databricks-8980148002/
+palantir-f10a06c2-0589-4b4b-8a4d-04deac23c82d,Palantir,"Forward Deployed Software Engineer, New Grad - Commercial","Warsaw, Poland",PL,early,,,2026-12-19,https://fdetimes.net/en/jobs/palantir-f10a06c2-0589-4b4b-8a4d-04deac23c82d/
+salesforce-jr372121,Salesforce,Forward Deployed Engineer,United Kingdom - London,GB,mid,,,2026-12-19,https://fdetimes.net/en/jobs/salesforce-jr372121/
+salesforce-jr373270,Salesforce,Forward Deployed Engineer Senior,California - San Francisco,US,senior,148500,223900,2026-12-19,https://fdetimes.net/en/jobs/salesforce-jr373270/
+salesforce-jr373222,Salesforce,Lead Forward Deployed Engineer,Spain - Madrid,ES,senior,,,2026-12-19,https://fdetimes.net/en/jobs/salesforce-jr373222/
+salesforce-jr373221,Salesforce,Lead Forward Deployed Engineer,Spain - Madrid,ES,senior,,,2026-12-19,https://fdetimes.net/en/jobs/salesforce-jr373221/
 column-1367df7a-7824-41a4-9d71-9c396a67e2b4,Column,Forward Deployed Product Lead,"San Francisco, CA",US,senior,150000,300000,2026-12-18,https://fdetimes.net/en/jobs/column-1367df7a-7824-41a4-9d71-9c396a67e2b4/
 amazon-10631444,Amazon (AWS),"Forward Deployed Engineer (FDE), AWS Forward Deployed Engineering, US Government","Denver, Colorado, USA",US,mid,,,2026-12-18,https://fdetimes.net/en/jobs/amazon-10631444/
 turing-6299525004,Turing,Staff Forward Deployed Engineer,"New York, New York, United States",US,senior,220000,250000,2026-12-18,https://fdetimes.net/en/jobs/turing-6299525004/
 salesforce-jr369990,Salesforce,"Lead AI Agent Engineer / Forward Deployed Engineer, Arabic-Speaking",United Arab Emirates - Dubai,AE,senior,,,2026-12-17,https://fdetimes.net/en/jobs/salesforce-jr369990/
 microsoft-1970393557138190,Microsoft,Senior Software Engineer - FDE Security,"United Kingdom, London, London",GB,senior,,,2026-12-17,https://fdetimes.net/en/jobs/microsoft-1970393557138190/
 rivet-deba2a46-282b-47a7-a303-e2763904e09f,Rivet,"Deployment Strategist, International","Washington, DC",US,early,,,2026-12-17,https://fdetimes.net/en/jobs/rivet-deba2a46-282b-47a7-a303-e2763904e09f/
-uipath-a6357dff-ac0e-4150-a939-050ec6bb5b81,UiPath,Principal Forward Deployed Engineer,Bellevue,,senior,,,2026-12-17,https://fdetimes.net/en/jobs/uipath-a6357dff-ac0e-4150-a939-050ec6bb5b81/
+uipath-a6357dff-ac0e-4150-a939-050ec6bb5b81,UiPath,"Engineering Manager, Forward Deployed Engineering",Bellevue,,senior,,,2026-12-17,https://fdetimes.net/en/jobs/uipath-a6357dff-ac0e-4150-a939-050ec6bb5b81/
 salesforce-jr372980,Salesforce,Forward Deployed Engineer - Belgium,Belgium - Brussels,,mid,,,2026-12-17,https://fdetimes.net/en/jobs/salesforce-jr372980/
 adaptyv-5364fbac-e4ea-4abe-a77f-196ae9b816e9,Adaptyv,Forward Deployed Scientist,London,GB,mid,,,2026-12-17,https://fdetimes.net/en/jobs/adaptyv-5364fbac-e4ea-4abe-a77f-196ae9b816e9/
 celonis-8237605003,Celonis,Forward Deployed Engineer - CPG & Retail,"Copenhagen, Denmark",,mid,,,2026-12-17,https://fdetimes.net/en/jobs/celonis-8237605003/
@@ -782,13 +785,11 @@ chalk-5496d29b-0c85-4ee2-b1cc-c3b8a58e8d04,Chalk,Forward Deployed Strategist,NY,
 coreweave-4703200006,CoreWeave,"Senior Forward Deployed Engineer, AI Agents","Sunnyvale, CA / San Francisco, CA",US,senior,182000,242000,2026-10-09,https://fdetimes.net/en/jobs/coreweave-4703200006/
 cresta-5106468008,Cresta,Forward Deployed Engineering Intern (AI Agent),"Toronto, Canada (Hybrid)",CA,early,,,2026-10-09,https://fdetimes.net/en/jobs/cresta-5106468008/
 cresta-5137369008,Cresta,Senior Forward Deployed Engineer (AI Agent) - Germany,"Berlin, Germany (Hybird) ",DE,senior,,,2026-10-09,https://fdetimes.net/en/jobs/cresta-5137369008/
-deepgram-4bfadd29-fa58-4e06-bbf0-7b5dbc41a621,Deepgram,"Forward-Deployed Engineer (FDE), Strategic Accounts","San Francisco, CA",US,mid,,,2026-10-09,https://fdetimes.net/en/jobs/deepgram-4bfadd29-fa58-4e06-bbf0-7b5dbc41a621/
 elevenlabs-cee1d585-329b-4935-b7a3-5ca9104c2573,ElevenLabs,Deployment Strategist - Chile,Chile,CL,mid,,,2026-10-09,https://fdetimes.net/en/jobs/elevenlabs-cee1d585-329b-4935-b7a3-5ca9104c2573/
 elevenlabs-1f7a2786-46d3-46c9-81f3-c3849b412988,ElevenLabs,Forward Deployed Engineer - Software Engineer - Argentina,Argentina,AR,mid,,,2026-10-09,https://fdetimes.net/en/jobs/elevenlabs-1f7a2786-46d3-46c9-81f3-c3849b412988/
 figma-6158162004,Figma,Forward Deployed Engineer,"San Francisco, CA • New York, NY • United States",US,mid,153000,376000,2026-10-09,https://fdetimes.net/en/jobs/figma-6158162004/
 intercom-8185627,Intercom,Senior Forward Deployed Data Scientist,"San Francisco, California",US,senior,206600,229000,2026-10-09,https://fdetimes.net/en/jobs/intercom-8185627/
 labelbox-5101187007,Labelbox,"Forward Deployed Engineer, RL Environments",San Francisco Bay Area,US,mid,140000,200000,2026-10-09,https://fdetimes.net/en/jobs/labelbox-5101187007/
-labelbox-5158989007,Labelbox,Forward Deployed Engineering Manager,San Francisco Bay Area,US,senior,190000,250000,2026-10-09,https://fdetimes.net/en/jobs/labelbox-5158989007/
 labelbox-5101375007,Labelbox,Forward Deployed Research Scientist,San Francisco Bay Area,US,mid,200000,300000,2026-10-09,https://fdetimes.net/en/jobs/labelbox-5101375007/
 legora-f76a3939-895d-4203-9322-927bae45f533,Legora,Senior / Staff Forward Deployed Engineer,New York City,US,senior,,,2026-10-09,https://fdetimes.net/en/jobs/legora-f76a3939-895d-4203-9322-927bae45f533/
 modal-9fadb51f-ce11-41b1-84d5-470e66cc8ee9,Modal,Forward Deployed Engineer - ML,New York,US,mid,,,2026-10-09,https://fdetimes.net/en/jobs/modal-9fadb51f-ce11-41b1-84d5-470e66cc8ee9/
